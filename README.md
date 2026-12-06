@@ -2,8 +2,7 @@
 <h3 align="center">A Roboticist and GEN AI engineer</h3>
 
 ## About
-- 🎓 B.Tech in Robotics & Automation Engineering
-- 🤖 Passionate about Robotics, GEN Ai and Automation
+- 🤖 Enterprise Generative AI Engineer
 - 👁️ Building Computer Vision and Face Recognition applications with Python & OpenCV
 - 🌐 Exploring Generative AI, Machine Learning and Cloud Technologies
 - 💻 Open Source Contributor (GSSoC '24)
